@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+     <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+ <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+nav a {
+    text-decoration: none;
+    color: #666;
+    margin: 0 15px;
+}
+
+nav a.active {
+    color: #e91e63; /* Pink color from the design */
+}
+
+.book-now {
+    background-color: #e91e63;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.intro h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.salon-details {
+    margin-top: 50px;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.detail-item h3 {
+    font-size: 0.9rem;
+    color: #888;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 5px;
+}
+
+.map-placeholder {
+    background: #f0f0f0;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Header & Navigation */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: #888;
+    margin-right: 25px;
+    font-size: 0.9rem;
+}
+
+nav a.active {
+    color: #ff4d94; /* Pink highlight */
+}
+
+.book-now {
+    background-color: #ff4d94;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+/* Form Styling */
+.contact-container {
+    max-width: 600px;
+    margin: 50px 5%;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    box-sizing: border-box; /* Ensures padding doesn't affect width */
+}
+
+input::placeholder {
+    color: #ccc;
+}
+
+textarea {
+    resize: none;
+}
+
+.send-btn {
+    background-color: #ff4d94;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+}
+/* Footer */
+.footer {
+    background-color: #CFBAC2;
+    padding: 50px 20px;
+    text-align: center;
+    color: #555;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    color: #555;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.social-icons a {
+    color: #ffffff;
+    font-size: 18px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    transform: scale(1.2);
+}
+
+.footer p {
+    font-size: 13px;
+    opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .footer-links {
+        gap: 20px;
+    }
+}
+
+    </style>
+</head>
+<body>
+   <header>
+        <div class="logo">Luxe Salon</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="about.html">About</a>
+            <a href="contact.html" class="active">Contact</a>
+            <a href="booknow.html"><button class="book-now">Book Now</button></a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="intro">
+            <h1>Contact Us</h1>
+            <p>We're here to help! Whether you have a question about our services, need assistance with booking, or just want to say hello, we'd love to hear from you. Reach out to us using the contact information below or fill out the form, and we'll get back to you as soon as possible.</p>
+        </section>
+
+        <section class="salon-details">
+            <h2>Salon Details</h2>
+            <div class="details-grid">
+                <div class="detail-item">
+                    <h3>Address</h3>
+                    <p>123 Beauty Lane, Suite 456<br>Cityville, State 78901</p>
+                </div>
+                <div class="detail-item">
+                    <h3>Phone</h3>
+                    <p>(555) 123-4567</p>
+                </div>
+                <div class="detail-item">
+                    <h3>Email</h3>
+                    <p>info@glamora.com</p>
+                </div>
+                <div class="detail-item">
+                    <h3>Working Hours</h3>
+                    <p>Monday - Friday: 9 AM - 7 PM<br>Saturday: 10 AM - 6 PM<br>Sunday: Closed</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="map">
+            <h2>Find Us</h2>
+            
+               <img src="map.jpg" width="1000px">
+            
+        </section>
+    </main>  
+
+     <main class="contact-container">
+        <form id="contactForm">
+            <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" placeholder="Enter your name">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Your Email</label>
+                <input type="email" id="email" placeholder="Enter your email">
+            </div>
+
+            <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" placeholder="Enter the subject">
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" rows="6"></textarea>
+            </div>
+
+            <button type="submit" class="send-btn">Send Message</button>
+        </form>
+    </main><br><br>
+
+
+    <!-- Footer -->
+<footer class="footer">
+    <div class="footer-container">
+
+        <div class="footer-links">
+            <a href="#">About Us</a>
+            <a href="#">Contact</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+        </div>
+
+        <div class="social-icons">
+         
+           <i class="bi bi-instagram"></i>
+        <i class="bi bi-facebook"></i>
+            <i class="bi bi-twitter"></i>
+        </div>
+
+        <p class="copyright">
+            ©2024 Luxe Salon. All rights reserved.
+        </p>
+
+    </div>
+</footer>
+</body>
+</html>
